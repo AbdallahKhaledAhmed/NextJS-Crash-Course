@@ -127,4 +127,10 @@
   html {
     @apply font-sans;
   }
+  input {
+    @apply rounded border-2 w-100 my-2
+  }
+  button {
+    @apply border w-60 cursor-pointer bg-gray-600
+  }
 }
